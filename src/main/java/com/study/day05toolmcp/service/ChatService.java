@@ -1,4 +1,4 @@
-package com.study.day05toolmcp;
+package com.study.day05toolmcp.service;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
